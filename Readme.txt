@@ -1,0 +1,57 @@
+Instagram Story Viewer
+
+In this assignment, let's build an Instagram Story Viewer page by applying the CSS concepts we learned till now.
+
+Refer to the below images.
+
+The following images illustrate all device sizes, from extra small to extra large.
+
+Extra Small (Size < 576px), Small (Size >= 576px):
+
+instagram-story-viewer
+
+Medium (Size >= 768px), Large (Size >= 992px), and Extra Large (Size >= 1200px):
+
+
+Instructions:
+The direction of the linear-gradient for the banner section should be different for devices below 768px and equal and above 768px.
+Use the HTML nav element to provide navigation links, either within the current document or to other documents.
+The links in the HTML nav element should be hidden in devices below 768px and visible in devices equal to and above 768px.
+The HTML input element and HTML button element for search should be hidden in devices below 768px.
+The features of the Instagram Story viewer should be displayed vertically in devices below 768px.
+The features of the Instagram Story viewer should be displayed horizontally in devices equal to and above 768px.
+Note
+Achieve the design using the CSS Flexbox layout and Media queries.
+Try to achieve the design as close as possible.
+Resources
+https://assets.ccbp.in/frontend/intermediate-rwd/instagram-story-viewer-logo.png
+https://assets.ccbp.in/frontend/intermediate-rwd/search-icon-img.png
+https://assets.ccbp.in/frontend/intermediate-rwd/no-account-img.png
+https://assets.ccbp.in/frontend/intermediate-rwd/anonymous-img.png
+https://assets.ccbp.in/frontend/intermediate-rwd/download-img.png
+CSS Colors used:
+Linear Gradient Colors Hex Codes Used:
+
+#f54f5a
+#f58529
+#f64f59
+#d267c4
+#00ffff
+
+Text Color Hex Codes Used:
+
+#ffffff
+#0f172a
+
+Background Color Hex Codes Used:
+
+#3b82f6
+CSS Font families used:
+Roboto
+Lobster
+Concepts Review
+Want to quickly review some of the concepts you’ve been learning?
+
+Take a look at the Cheat Sheets.
+
+
